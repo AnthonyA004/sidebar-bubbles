@@ -1,0 +1,12 @@
+{
+  "name": "sidebar-bubbles",
+  "version": "2.1.0-beta.1",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "check": "tsc --noEmit --strict --target es2022 --lib es2022,dom,dom.iterable --module esnext --moduleResolution bundler --skipLibCheck src/main.ts",
+    "build": "esbuild src/main.ts --bundle --minify --format=esm --target=es2020,chrome108 --outfile=dist/dev.tonymixoreo.sidebar-bubbles/plugin.js"
+  },
+  "devDependencies": { "esbuild": "^0.25.0", "typescript": "~5.4.5" }
+}
