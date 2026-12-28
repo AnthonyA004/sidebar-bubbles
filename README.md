@@ -4,6 +4,16 @@ Plugin para **Cider 4** (PluginKit v4), por Tony_Mix_Oreo.
 
 > **Esto es una beta, no un producto terminado.** Es una propuesta de estilo: úsala tal cual, cámbiala o toma las partes que te sirvan como base para tu propio diseño.
 
+![Mi espacio](docs/1-inicio.jpg)
+
+| Menú completo | Solo letra |
+|---|---|
+| ![Menú completo](docs/2-menu.jpg) | ![Solo letra](docs/3-letra.jpg) |
+| **Tu semana** | **Tu constelación** |
+| ![Tu semana](docs/4-semana.jpg) | ![Tu constelación](docs/5-constelacion.jpg) |
+
+*Imágenes de una demostración con artistas, portadas y letras inventados; en Cider, el menú y el reproductor son los suyos.*
+
 ## Qué hace
 
 - **Barra de burbujas:** la barra lateral se encoge a una columna con las portadas de tus álbumes y listas. "Más" abre el menú completo y "Menos" vuelve a las burbujas.
@@ -21,7 +31,7 @@ El ambiente, las estrellas y el visualizador se cambian en **Mi espacio → Pers
 
 ## Lo que aún falla o falta
 
-- Al pulsar "Más" o "Menos" puede verse un parpadeo muy breve de vez en cuando.
+- Al pulsar "Más" o "Menos", cambiar de ambiente o desplazarse puede verse un parpadeo muy breve de vez en cuando.
 - El botón del videoclip no se ha probado con una canción que tenga video.
 - La interfaz está solo en español.
 - Solo se ha probado en Windows, en una computadora.
